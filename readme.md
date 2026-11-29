@@ -97,7 +97,6 @@ The notebook uses the fences to filter outliers from `Time_taken(min)`. It then 
 
 ## Tech Stack
 
-- 
 
 
 
